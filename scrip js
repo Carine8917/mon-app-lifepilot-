@@ -1,0 +1,3 @@
+console.log("LifePilot est prêt à l'emploi !");
+const listeTaches = [{nom: "Ma première tâche", cochee: false}];
+document.getElementById('liste').innerHTML = `<div>${listeTaches[0].nom}</div>`;

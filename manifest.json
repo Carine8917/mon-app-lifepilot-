@@ -1,0 +1,6 @@
+{
+  "name": "LifePilot",
+  "short_name": "LifePilot",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff"
